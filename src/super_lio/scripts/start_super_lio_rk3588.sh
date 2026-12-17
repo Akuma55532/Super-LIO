@@ -11,7 +11,6 @@ fi
 source /opt/ros/humble/setup.bash
 source "$HOME/ws_livox/install/setup.bash"
 source "$HOME/Super-LIO/install/setup.bash"
-export ROS_DOMAIN_ID="${ROS_DOMAIN_ID:-0}"
 
 # 沿用终端的 ROS 通信配置。launch、Super-LIO 节点及其工作线程继承相同的 CPU 亲和性。
 exec taskset -c 4-7 ros2 launch super_lio Livox_mid360.py "$@"
